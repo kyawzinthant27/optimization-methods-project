@@ -203,6 +203,8 @@ def image_examples(output, rows, results, ids):
     """Predetermined IDs, identical center crops at 1:1 pixels; no cherry-picked crop."""
     from PIL import Image, ImageDraw
 
+import utils.transport
+import utils.session
     feasible = [
         r
         for r in results
