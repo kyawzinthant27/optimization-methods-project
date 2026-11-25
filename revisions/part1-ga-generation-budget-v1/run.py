@@ -17,6 +17,8 @@ from course.run_ab import validate_record
 from image_quality.run import environment
 
 
+import utils.transport
+import utils.session
 def read(p):
     return json.loads((root / p).read_text())
 
